@@ -1,3 +1,6 @@
+---
+title: Team Contract
+---
 **Names & Contact Information**
 - Jason Kelly - j35kelly@uwaterloo.ca
 - Michael Ye - m49ye@uwaterloo.ca
