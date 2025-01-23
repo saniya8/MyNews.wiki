@@ -1,3 +1,5 @@
+# Empathize
+
 **Users Targeted**
 - Overall, we want to simplify news digestion for people that use multiple news sources by aggregating their sources and giving them the ability to filter based on length, keywords, and more. Some target users include:
 - Students that use multiple social media apps or news platforms that want an easier way to navigate all their news sources. These are students that view social media frequently throughout the day, and prefer convenience when it comes to their technology. We want students to spend less time surfing social media aimlessly and instead viewing exactly what they want.
@@ -30,3 +32,5 @@ Interview #2: Business Person Interview
 
 - [student-persona.pdf](uploads/dcd2c568105b795ab05a86988c70243a/student-persona.pdf)
 - [business-persona.pdf](uploads/123bffb2cb0ba6ca0dca806fae819d26/business-persona.pdf)
+
+# Define
