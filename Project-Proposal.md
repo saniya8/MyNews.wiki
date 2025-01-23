@@ -25,3 +25,7 @@ Interview #2: Business Person Interview
 - Partakes in discussions with their coworkers about relevant news, and applies insights to better inform their strategy and decisions
 - Expresses frustration over the amount of superficial news articles (such as celebrity gossip, misleading articles) and wants to be able to read high-quality articles from a range of news sources to reduce information bias
 - Want to be able to filter news by different sectors and industries to be able to compare different articles that address similar topics
+
+**User Personas**
+
+[student-persona.pdf](uploads/4921afc92f3455b96d5f054699ff91f1/student-persona.pdf)
