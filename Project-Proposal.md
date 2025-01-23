@@ -4,7 +4,8 @@
 - Business people that sift through daily news releases and company updates can use our app to aggregate their news sources and filter to companies, industries, or business people. Having the ability to filter to shorter articles can help them digest information quicker while reading on the train to/from work or between meetings.
 
 **Interview Notes**
-Student Interview 
+
+Interview #1: Student Interview 
 - Age: 22
 - School: University of Waterloo
 - Number of Social Media Apps: 5 "main" apps (Instagram, Twitter, TikTok, Reddit, and LinkedIn)
@@ -13,3 +14,14 @@ Student Interview
 - Does talk to friends about news and what is going on in the world (wants to be "well informed")
 - Does feel like there is a lot of media to digest and some of it is "click-bait" and not worth reading but is still in their feed
 - Would like more filtering on Instagram and Twitter to better filter to articles that interest them (less "recommended" posts and more posts from the sources they prefer)
+
+Interview #2: Business Person Interview
+- Age: 37
+- Occupation: Director of Finance and Operations
+- Platforms Used: use variety of reliable news sources to stay up to date (Reuters, Bloomberg, The New York Times, The Wall Street Journal, and CBC News)
+- Read news on a daily basis with the goal of constantly staying up to date. Consume news primarily using portable devices, like phones and tablets
+- Typically read news on-the-go, such as during their commute or during breaks at work
+- Prefer short, objective, data-driven articles that they can get key insights from
+- Partakes in discussions with their coworkers about relevant news, and applies insights to better inform their strategy and decisions
+- Expresses frustration over the amount of superficial news articles (such as celebrity gossip, misleading articles) and wants to be able to read high-quality articles from a range of news sources to reduce information bias
+- Want to be able to filter news by different sectors and industries to be able to compare different articles that address similar topics
