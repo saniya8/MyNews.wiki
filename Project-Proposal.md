@@ -36,3 +36,6 @@ Interview #2: Business Person Interview
 # Define
 
 **User Stories**
+- As a student, I don’t have much time to spend reading the news but I want to keep up with the most important current events. I wish I had access to condensed versions of my preferred news topics.
+- As a director of finance, obtaining information as efficiently as possible is extremely important to my job performance. Having news delivered without unnecessary clutter and bias would be beneficial.
+- I am only interested in financial news or significant topics that could affect the economy but most popular news apps give me a wide variety of topics, making it harder to find what I’m looking for.
