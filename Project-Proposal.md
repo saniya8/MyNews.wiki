@@ -49,6 +49,7 @@ Our users are people who want to be more informed about the world, but do not ha
 - Lack of knowledge of different news platforms available 
 - Low incentive to follow the news at all aside from your daily social media feed
 - Low individual customization features available
+
 By tackling our identified underlying problem, we hope to provide an application that solves the pain points above by simplifying and aggregating news sources for our target users.
 
 
