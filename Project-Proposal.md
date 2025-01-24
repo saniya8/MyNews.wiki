@@ -40,11 +40,16 @@ Interview #2: Business Person Interview
 - As a director of finance, obtaining information as efficiently as possible is extremely important to my job performance. Having news delivered without unnecessary clutter and bias would be beneficial.
 - I am only interested in financial news or significant topics that could affect the economy but most popular news apps give me a wide variety of topics, making it harder to find what I’m looking for.
 
-# Problem Statement
+**Problem Statement**
 
-Our users are people who want to be more informed about the world, but do not have the time to sift through the many social media and news platforms out there today. Our two interviewed personas
-
-Underlying Problem:
+Our users are people who want to be more informed about the world, but do not have the time to sift through the many social media and news platforms out there today. Our two interviewed personas Business Beatrice and Student Sam are examples of people at different stages in life who have a need for our application. The underlying problem we are trying to solve is that online information is heavily scattered in the status quo. This leads to many of the pain points consumers experience when consuming news, such as: 
+- Users not having the time to consolidate information across many different platforms
+- Polarization of political biases as a result of the consumption of media from single sources (narrowing perspectives)
+- Misinformation through social media
+- Lack of knowledge of different news platforms available 
+- Low incentive to follow the news at all aside from your daily social media feed
+- Low individual customization features available
+By tackling our identified underlying problem, we hope to provide an application that solves the pain points above by simplifying and aggregating news sources for our target users.
 
 
 
