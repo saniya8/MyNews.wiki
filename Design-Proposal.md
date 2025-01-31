@@ -27,3 +27,7 @@ Problem - low individual customization features available
 
 # Prototype
 Focus on News Aggregation based on how APIs exist that do this and we can plug in and add additional features. Daily digest requires greater customization which we believe is harder to execute as it is more naunced
+
+![image](uploads/985572d6f43c35488a41bd9c5be1e4ab/image.png){width=608 height=356}
+
+![image](uploads/3fdacda173d815294c9f4ad97cbe458f/image.png){width=584 height=383}
