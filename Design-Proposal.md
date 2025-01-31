@@ -1,22 +1,28 @@
 # Ideate
 
-Problem - News Aggregation: Aggregate news from multiple sources (e.g., Bloomberg, Reuters, social media platforms) into one centralized platform
-Daily digest: Send users a curated, personalized summary of top news based on their preferences
-Bias Slider/filter: tool that adjusts the political spectrum of the news shown (e.g., left, center, right), this could be determined by NLP.
-Identify Bias based on the source: Fox = right wing etc
-Multiple Source Comparison: Show multiple articles on the same topic from different sources and highlight varying viewpoints
-Neutral Summaries: Use AI to generate unbiased summaries of articles for quick, objective insights.
+Problem - Scattered news sources
+- Aggregate news from multiple sources (e.g., Bloomberg, Reuters, social media platforms) into one centralized platform
 
-Keep track of aggregation sources, have open discussion and characterization/categories of news sources
+Problem - Timeliness
+- Send users a curated, personalized summary of top news based on their preferences
 
-"Goodreads news version - seeing friend article reading activity, recommendations, etc."
+Problem - Political biases, polarization of opinion
+- Bias Slider/filter: tool that adjusts the political spectrum of the news shown (e.g., left, center, right), this could be determined by NLP.
+- Identify Bias based on the source: Fox = right wing etc
+- Multiple Source Comparison: Show multiple articles on the same topic from different sources and highlight varying viewpoints
+- Neutral Summaries: Use AI to generate unbiased summaries of articles for quick, objective insights.
 
-Low incentive to follow news gamification - rewards, streaks, medals, etc.
+Problem - Transparency
+- Keep track of aggregation sources, have open discussion and characterization/categories of news sources
 
-Personalization makes news more interesting to consumers
+Problem - Low motivation and connection
+- "Goodreads news version - seeing friend article reading activity, recommendations, etc."
+- Implementing gamification - rewards, streaks, medals, etc. (NY Times case study)
 
-Problem 6: low individual customization features available. High personalization - custom themes, pre-set theme options, topic choices
-Algorithm that adjusts what articles are pushed to you based on previously explored articles/topics
+Problem - low individual customization features available
+- Using personalization to make news more interesting to consumers
+- High personalization - custom themes, pre-set theme options, topic choices
+- Algorithm that adjusts what articles are pushed to you based on previously explored articles/topics
 
 
 # Prototype
