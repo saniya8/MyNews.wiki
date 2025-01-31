@@ -1,4 +1,4 @@
-Ideate
+# Ideate
 1.
 - Problem 1:
 News Aggregation: Aggregate news from multiple sources (e.g., Bloomberg, Reuters, social media platforms) into one centralized platform
@@ -25,3 +25,5 @@ algorithm that adjusts what articles are pushed to you based on previously explo
 
 Prototype
 Choose News Aggregation based on how APIs exist that do this and we can plug in and add additional features. Daily digest requires greater customization which we believe is harder to execute as it is more naunced 
+
+# Prototype
