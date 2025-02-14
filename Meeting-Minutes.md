@@ -1,4 +1,4 @@
-**Project Intro Meeting (Jan 15th 2025)**
+**Project Intro Meeting (Jan 15, 2025)**
 
 Attendees:
 - Everyone
@@ -7,6 +7,7 @@ Agenda:
 - Chat first about the course and what our experience is with app dev
 - Pick an idea for the project
 - Set up the team contract and work on the project setup
+
 Notes:
 - Decided that we wanted to go with a news aggregator app, but thought it would be smart to run by the professor before to see what he thinks before deciding
 
@@ -15,11 +16,11 @@ Decisions:
 
 Actions:
 - Ask the professor about the idea the next time we are in class (Oliver and Michael, next class)
-- Look into free news api we could use for the project (Oliver, before next class)
+- Look into free news API we could use for the project (Oliver, before next class)
 - Create the discord where we will communicate for the remainder of the project (Michael, asap)
 - Create the team contract (Everyone, Michael to edit and finalize, asap)
 
-**Project Proposal Meeting (Jan 21th 2025)**
+**Project Proposal Meeting (Jan 21, 2025)**
 
 Attendees:
 - Everyone
@@ -34,14 +35,14 @@ Decisions:
 - Pick who does what and when they can have it done by
 
 Actions:
-- Oliver to do Emphasize (due Jan 22nd 2025)
-- Oliver to do 1 interview (due Jan 22nd 2025)
-- Saniya to do 1 interview (due Jan 22nd 2025)
-- Saniya to also do the User Persona (due Jan 22nd 2025)
-- Jason to do the User Stories (due Jan 24th 2025)
-- Michael to do the Problem statement, revise the doc, and submit (due Jan 24th 2025)
+- Oliver to do Emphasize (Jan 22nd)
+- Oliver to do 1 interview (Jan 22nd)
+- Saniya to do 1 interview (Jan 22nd)
+- Saniya to also do the User Personas (Jan 22nd)
+- Jason to do the User Stories (Jan 24th)
+- Michael to do the Problem statement, revise the doc, and submit (Jan 24th)
 
-**Design Proposal Kick Off (Jan 29th 2025)**
+**Design Proposal Kick Off (Jan 29, 2025)**
 
 Attendees:
 - Everyone
@@ -51,21 +52,22 @@ Agenda:
 - Divide up work for the design proposal
 
 Notes:
-- Most people didnt have experience working with Figma, so Oliver created a template first and then everyone else built of the template
+- Most people didn't have experience working with Figma, so Oliver created a template first and then everyone else built off the template
 
 Decisions:
 - Picked who needs to do what portions of the sprint and when they should be due
 
 Actions:
+- Everyone to brainstorm and write out the Ideas Addressing Problems (Jan 28th)
 - Jason to create a Figma project and add everyone else (Jan 29th)
 - Michael to do the Ideate portion (Jan 30th)
 - Oliver to create the loading page, login page, home page, and article page (Jan 30th)
-- Michael to do filter view page (Jan 30th)
+- Saniya to do Filter View page (Jan 30th)
 - Jason to do Goals page (Jan 30th)
-- Saniya to do Social page (Jan 30th)
-- Saniya to do final edits and submit (Jan 31st)
+- Michael to do Social page (Jan 30th)
+- Saniya to do explain proposed solution, final edits and submit (Jan 31st)
 
-**Sprint 1 Planning Session (Feb 5th)**
+**Sprint 1 Planning Session (Feb 5, 2025)**
 
 Attendees:
 - Everyone
@@ -75,7 +77,7 @@ Agenda:
 - Brainstorm ideas for the next sprint
 
 Notes:
-- Most of us have minimal app dev experience so we just picked the features we wanted to implement as none of us had prior experience (ie a strength) implementing anything for an app
+- Most of us have minimal app dev experience so we just picked the features we wanted to implement as none of us had prior experience (i.e., a strength) implementing anything for an app
 - Will hold meetings during the sprint when necessary if issues arise
 - Discord is our main source of communication about work
 - Saniya helped Oliver with navigation bar as he was having trouble getting it fully working
@@ -87,15 +89,19 @@ Decisions:
 Actions:
 - Oliver to implement navigation bar functionality (Feb 13th)
 - Oliver to finalize meeting minutes (Feb 14th)
-- Oliver to finalize Issues (Feb 14th)
-- Saniya to set up gitignore file and clean up project before we start adding more code (Feb 6th)
-- Saniya to create login and setup authentication (Feb 14th)
-- Saniya to create intro page before log in (Feb 14th)
+- Oliver to finalize issues (Feb 14th)
+- Saniya to set up .gitignore file and clean up project before we start adding more code (Feb 6th)
+- Saniya to create project in Firebase console and add everyone as owners (Feb 9)
+- Saniya to create login and registration and setup authentication (Feb 9th)
+- Saniya to create rough copy of Settings screen (Feb 13th)
 - Jason to set up folder for the views and view model (Feb 7th)
-- Jason to create rough copy of HomeScreen and Goal Screen (Feb 13th)
-- Michael to help with meeting minutes and Issue finalization (Feb 14th)
+- Jason to create rough copy of Home Screen (Feb 13th)
+- Jason to create rough copy of Goals Screen (Feb 13th)
+- Michael to create rough copy of Social Screen (Feb 13th)
+- Michael to help with meeting minutes (Feb 14th)
+- Michael to help finalize issues (Feb 14th)
 
-**Demo Day Meeting (Feb 14th)**
+**Demo Day Meeting (Feb 14, 2025)**
 
 Attendees:
 - Everyone
@@ -113,7 +119,8 @@ Decisions:
 Actions:
 - Saniya to talk about log in/authentication
 - Oliver to talk about navigation bar
-- Jason to talk about the home and goal screens
+- Jason to talk about the Home and Goals screens
+- Michael to talk about the Social screen
 
 
 
