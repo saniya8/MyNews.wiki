@@ -11,8 +11,7 @@ Notes:
 - Decided that we wanted to go with a news aggregator app, but thought it would be smart to run by the professor before to see what he thinks before deciding
 
 Decisions:
-
--Decided to go with a news aggregator app
+- Decided to go with a news aggregator app
 
 Actions:
 - Ask the professor about the idea the next time we are in class (Oliver and Michael, next class)
@@ -30,6 +29,9 @@ Agenda:
 
 Notes:
 - After talking with the professor we decided to keep the news aggregator idea as he liked it
+
+Decisions:
+- Pick who does what and when they can have it done by
 
 Actions:
 - Oliver to do Emphasize (due Jan 22nd 2025)
@@ -51,6 +53,9 @@ Agenda:
 Notes:
 - Most people didnt have experience working with Figma, so Oliver created a template first and then everyone else built of the template
 
+Decisions:
+- Picked who needs to do what portions of the sprint and when they should be due
+
 Actions:
 - Jason to create a Figma project and add everyone else (Jan 29th)
 - Michael to do the Ideate portion (Jan 30th)
@@ -60,5 +65,30 @@ Actions:
 - Saniya to do Social page (Jan 30th)
 - Saniya to do final edits and submit (Jan 31st)
 
+** Sprint 1 Planning Session (Feb 5th) **
+
+Attendees:
+- Everyone
+
+Agenda:
+- Discuss what should be done for this sprint
+- Brainstorm ideas for the next sprint
+
+Notes:
+- Most of us have minimal app dev experience so we just picked the features we wanted to implement as none of us had prior experience (ie a strength) implementing anything for an app
+- Will hold meetings during the sprint when necessary if issues arise
+- Discord is our main source of communication about work
+- Saniya helped Oliver with navigation bar as he was having trouble getting it fully working
+- A couple of us were busy with midterms the week of the demo so deadlines were pushed close to demo date
+
+Decisions:
+- Parts where sprint 1 were allocated and deadlines were set for when these parts should be completed
+
+Actions:
+- Oliver to implement navigation bar functionality (Feb 13th)
+- Oliver to finalize meeting minutes (Feb 14th)
+- Oliver to finalize Issues (Feb 14th)
+- Saniya to create login and setup authentication (Feb 14th)
+- Saniya to create intro page before log in (Feb 14th)
 
 
