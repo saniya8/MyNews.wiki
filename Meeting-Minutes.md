@@ -88,7 +88,32 @@ Actions:
 - Oliver to implement navigation bar functionality (Feb 13th)
 - Oliver to finalize meeting minutes (Feb 14th)
 - Oliver to finalize Issues (Feb 14th)
+- Saniya to set up gitignore file and clean up project before we start adding more code (Feb 6th)
 - Saniya to create login and setup authentication (Feb 14th)
 - Saniya to create intro page before log in (Feb 14th)
+- Jason to set up folder for the views and view model (Feb 7th)
+- Jason to create rough copy of HomeScreen and Goal Screen (Feb 13th)
+- Michael to help with meeting minutes and Issue finalization (Feb 14th)
+
+**Demo Day Meeting (Feb 14th)**
+
+Attendees:
+- Everyone
+
+Agenda:
+- Walk through what everyone should talk about for the demo
+
+Notes:
+- We decided everyone should talk about their parts they implemented, mentioning challenges they faced when implementing and the overall idea they were going for
+
+Decisions:
+- Understand what everyone is talking about
+- We decided everyone should talk about their parts they implemented, mentioning challenges they faced when implementing and the overall idea they were going for
+
+Actions:
+- Saniya to talk about log in/authentication
+- Oliver to talk about navigation bar
+- Jason to talk about the home and goal screens
+
 
 
