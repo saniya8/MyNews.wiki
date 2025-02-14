@@ -11,6 +11,7 @@ Notes:
 - Decided that we wanted to go with a news aggregator app, but thought it would be smart to run by the professor before to see what he thinks before deciding
 
 Decisions:
+
 -Decided to go with a news aggregator app
 
 Actions:
