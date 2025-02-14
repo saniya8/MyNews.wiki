@@ -2,14 +2,17 @@
 
 Attendees:
 - Everyone
+
 Agenda:
 - Chat first about the course and what our experience is with app dev
 - Pick an idea for the project
 - Set up the team contract and work on the project setup
 Notes:
 - Decided that we wanted to go with a news aggregator app, but thought it would be smart to run by the professor before to see what he thinks before deciding
+
 Decisions:
 -Decided to go with a news aggregator app
+
 Actions:
 - Ask the professor about the idea the next time we are in class (Oliver and Michael, next class)
 - Look into free news api we could use for the project (Oliver, before next class)
@@ -20,10 +23,13 @@ Actions:
 
 Attendees:
 - Everyone
+
 Agenda:
 - Divide up work for the project proposal submission
+
 Notes:
 - After talking with the professor we decided to keep the news aggregator idea as he liked it
+
 Actions:
 - Oliver to do Emphasize (due Jan 22nd 2025)
 - Oliver to do 1 interview (due Jan 22nd 2025)
@@ -36,11 +42,14 @@ Actions:
 
 Attendees:
 - Everyone
+
 Agenda:
 - Decide how we want to structure the app (screens needed, features, etc)
 - Divide up work for the design proposal
+
 Notes:
 - Most people didnt have experience working with Figma, so Oliver created a template first and then everyone else built of the template
+
 Actions:
 - Jason to create a Figma project and add everyone else (Jan 29th)
 - Michael to do the Ideate portion (Jan 30th)
