@@ -65,7 +65,7 @@ Actions:
 - Saniya to do Social page (Jan 30th)
 - Saniya to do final edits and submit (Jan 31st)
 
-** Sprint 1 Planning Session (Feb 5th) **
+**Sprint 1 Planning Session (Feb 5th)**
 
 Attendees:
 - Everyone
