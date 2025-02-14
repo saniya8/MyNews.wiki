@@ -17,6 +17,7 @@ Actions:
 - Create the team contract (Everyone, Michael to edit and finalize, asap)
 
 **Project Proposal Meeting (Jan 21th 2025)**
+
 Attendees:
 - Everyone
 Agenda:
@@ -32,6 +33,7 @@ Actions:
 - Michael to do the Problem statement, revise the doc, and submit (due Jan 24th 2025)
 
 **Design Proposal Kick Off (Jan 29th 2025)**
+
 Attendees:
 - Everyone
 Agenda:
