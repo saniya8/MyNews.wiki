@@ -122,5 +122,28 @@ Actions:
 - Jason to talk about the Home and Goals screens
 - Michael to talk about the Social screen
 
+**Sprint 2 Planning Meeting (Feb 26th, 2025)**
 
+Attendees:
+- Everyone
 
+Agenda:
+- Go over what has already been started for the sprint (ie some group members started early)
+- Plan out the remainder of the sprint
+
+Notes:
+- Home page is mostly complete
+- Other pages need to be implemented
+- API is integrated
+
+Decisions:
+- Divide up the work for the upcoming sprint
+- Set deadlines for the work for the demo
+- Decide when to meet next
+
+Actions:
+- Jason to work on condense article feature (ie being able to scrap the text for each article them summarize) (Wed March 5th)
+- Oliver to work on Friend feature (add/delete friend/follower) (Wed March 5th)
+- Saniya to look into the save article feature (Wed March 5th)
+- Michael to work on gamification (brainstorming/planning as this is the last feature to implement)
+- We will meet March 5th next
