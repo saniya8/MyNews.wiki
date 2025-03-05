@@ -147,3 +147,29 @@ Actions:
 - Saniya to look into the save article feature (Wed March 5th)
 - Michael to work on gamification (brainstorming/planning as this is the last feature to implement)
 - We will meet March 5th next
+
+**Sprint 2 Update Meeting (March 5th 2025)**
+
+Attendees:
+-Everyone
+
+Agenda:
+- Go over progress so far for the sprint
+- Update deadlines if necessary
+- Plan out how the demo will go
+- Go through issues and update accordingly
+
+Notes:
+- Agreed to change the UI for friends feature (search by username and then hit plus sign to add as friend)
+- Friend feature moved will be completed next spring (that's the goal)
+- Condense feature is nearly complete
+- Save/delete article feature has been implemented
+
+Decisions:
+- Decide if we need to update any deadlines and set updated deadlines
+ 
+Actions:
+- Oliver to finish Friend feature by sprint 3
+- Michael to finish goal feature by sprint 3
+- Jason to debug condense feature should have done by sprint 3
+- Saniya to look into more complex filtering
