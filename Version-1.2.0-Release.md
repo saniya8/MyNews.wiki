@@ -3,7 +3,14 @@ Release date: 07-March-2025
 Version: 1.2.0
 
 Major Changes
-- ADD HERE
+- No duplicate usernames during registration
+- Used NewsAPI to pull in News articles on home page
+- Clicking on an article opens the full article from its source
+- Filtering by search
+- Filtering by category
+- Save articles on the Saved Articles screen
+- Delete saved articles from the Saved Articles screen
+- Condensed News Article feature to summarize article contents
 
 Issues
 - ADD HERE
