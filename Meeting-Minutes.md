@@ -1,3 +1,5 @@
+### Introductory Meetings
+
 **Project Intro Meeting (Jan 15, 2025)**
 
 Attendees:
@@ -67,6 +69,8 @@ Actions:
 - Michael to do Social page (Jan 30th)
 - Saniya to do explain proposed solution, final edits and submit (Jan 31st)
 
+### Sprint 1 Meetings
+
 **Sprint 1 Planning Session (Feb 5, 2025)**
 
 Attendees:
@@ -122,7 +126,9 @@ Actions:
 - Jason to talk about the Home and Goals screens
 - Michael to talk about the Social screen
 
-**Sprint 2 Planning Meeting (Feb 26th, 2025)**
+### Sprint 2 Meetings
+
+**Sprint 2 Planning Meeting (Feb 26, 2025)**
 
 Attendees:
 - Everyone
@@ -148,7 +154,7 @@ Actions:
 - Michael to work on gamification (brainstorming/planning as this is the last feature to implement)
 - We will meet March 5th next
 
-**Sprint 2 Update Meeting (March 5th 2025)**
+**Sprint 2 Update Meeting (Mar 5, 2025)**
 
 Attendees:
 -Everyone
@@ -172,4 +178,24 @@ Actions:
 - Oliver to finish Friend feature by sprint 3
 - Michael to finish goal feature by sprint 3
 - Jason to debug condense feature should have done by sprint 3
-- Saniya to look into more complex filtering
+- Saniya to look into additional filtering capabilities
+
+**Demo Day Meeting (Mar 7, 2025)**
+
+Attendees:
+- Everyone
+
+Agenda:
+- Walk through what everyone should talk about for the demo
+
+Notes:
+- Each person talk about features that have been implemented/features that will be implemented for next sprint
+
+Decisions:
+- Understand what everyone is talking about
+
+Actions:
+- Saniya to talk about home page, filtering, and saved articles
+- Oliver to talk about social page, ideas for future sprints
+- Jason to talk about the condensed article feature
+- Michael to talk about the goals page, ideas for future sprints
