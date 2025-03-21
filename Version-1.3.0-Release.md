@@ -1,6 +1,6 @@
-Release date: 07-March-2025
+Release date: 21-March-2025
 
-Version: 1.2.0
+Version: 1.3.0
 
 Major Changes
 ADD
