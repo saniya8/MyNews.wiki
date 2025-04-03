@@ -1,9 +1,9 @@
 ### Class Diagram
 ** Legend **
-Repository Classes: Model Layer (in Class Diagram)
-View_Model: Domain Layer (in Class Diagram) 
-Spherical Icon: Domain Layer (in Component diagram)
-: User Interface (in Component diagram)
+-Repository Classes: Model Layer (in Class Diagram)
+-View_Model: Domain Layer (in Class Diagram) 
+-Spherical Icon: Domain Layer (in Component diagram)
+-: User Interface (in Component diagram)
 
 ```mermaid
 classDiagram
