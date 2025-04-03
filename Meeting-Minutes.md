@@ -1,5 +1,3 @@
-### Introductory Meetings
-
 **Project Intro Meeting (Jan 15, 2025)**
 
 Attendees:
