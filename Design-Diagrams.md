@@ -1,9 +1,9 @@
 ### Class Diagram
 **Legend**
-- Spherical Icon: Database Layer (in Component diagram)
-- Repository Classes: Model Layer (in Class Diagram)
-- View_Model: Domain Layer (in Class Diagram) 
-- Rectangles: User Interface (in Component diagram)
+- Spherical Icon in Component Diagram = Database Layer
+- Repository Classes in Class Diagram = Model Layer
+- View_Model in Class Diagram = Domain Layer 
+- Rectangles in Component Diagram = User Interface Components
 
 ```mermaid
 classDiagram
