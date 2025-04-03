@@ -1,1 +1,7 @@
-![diagram.drawio.svg](uploads/cd3cf8a23a3f257aac67c09ece5e8512/diagram.drawio.svg)
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
