@@ -9,10 +9,6 @@ Class Diagram
 
 Component Diagram
 ```mermaid
----
-config:
-      theme: redux
----
 flowchart TD
     A@{ shape: circle, label: "User" } -->|User Sign Up| Register
     Article -->|Article Text| CondensedArticle
