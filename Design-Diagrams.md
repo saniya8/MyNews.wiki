@@ -1,4 +1,4 @@
-Class Diagram
+### Class Diagram
 ```mermaid
   graph TD;
       A-->B;
@@ -7,7 +7,7 @@ Class Diagram
       C-->D;
 ```
 
-Component Diagram
+### Component Diagram
 ```mermaid
   flowchart TD
     A((User)) -->|User Sign Up| Register;
