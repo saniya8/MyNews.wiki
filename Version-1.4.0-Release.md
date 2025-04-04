@@ -1,0 +1,20 @@
+Release date: 04-April-2025
+
+Version: 1.4.0
+
+Major Changes
+- Filtering by Country
+- Filtering by Date Range
+- Updated UI for Social Screen (Friend Activity)
+- Updated UI for Friends screen 
+- Updated backend for Streak feature
+- Updated backend for Missions feature
+- Created UI for Goals Screen (streak + missions)
+- Preferences in Settings Screen for user's to set the number of words to summarize in condensed article
+- Delete Account
+- Updated UI for Settings Screen
+
+Issues
+- [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
+
+Installer
