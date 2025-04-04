@@ -217,3 +217,25 @@ Actions:
 - Oliver to talk give update on friends feature
 - Jason to talk about the condensed article feature and the status of that
 - Michael to talk about the goals page
+
+**Demo Day Meeting (Apr 4, 2025)**
+
+Attendees:
+- Everyone
+
+Agenda:
+- Go over what everyone should talk about for the demo and plan out final submission
+
+Notes:
+- Each person talk about features that have been implemented/features that will be implemented for next sprint and overall update on their work
+- This is the final demo so ensure all aspects of the feature are shown
+
+Decisions:
+- Decide who speaks in what order for our demo
+- Decide if we want to meet again before the final submission
+
+Actions:
+- Saniya to talk about home page, filtering, and saved articles
+- Oliver to talk give update on friends feature (mostly UI for this demo)
+- Jason to talk about the condensed article feature
+- Michael to talk about final implementation of the goals page
