@@ -15,4 +15,4 @@ Issues
 - [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
 
 Installer
-- [MyNews-Sprint3.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-demo3.apk?ref_type=heads)
+- [MyNews-Demo3.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-demo3.apk?ref_type=heads)
