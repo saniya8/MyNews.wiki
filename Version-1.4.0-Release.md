@@ -13,6 +13,7 @@ Major Changes
 - Preferences in Settings Screen for user's to set the number of words to summarize in condensed article
 - Delete Account
 - Updated UI for Settings Screen
+- Added unit tests for the viewmodel
 
 Issues
 - [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
