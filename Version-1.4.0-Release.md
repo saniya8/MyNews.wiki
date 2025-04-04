@@ -5,14 +5,15 @@ Version: 1.4.0
 Major Changes
 - Filtering by Country
 - Filtering by Date Range
-- Updated UI for Social Screen (Friend Activity)
+- More robust error handling for Condensed Article screen
+- Updated UI for Social screen (Friend Activity)
 - Updated UI for Friends screen 
 - Updated backend for Streak feature
 - Updated backend for Missions feature
-- Created UI for Goals Screen (streak + missions)
-- Preferences in Settings Screen for user's to set the number of words to summarize in condensed article
+- Created UI for Goals screen (streak + missions)
+- Preferences in Settings screen for user's to set the number of words to summarize in condensed article
 - Delete Account
-- Updated UI for Settings Screen
+- Updated UI for Settings screen
 - Added unit tests for the viewmodel
 
 Issues
