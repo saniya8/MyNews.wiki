@@ -19,7 +19,7 @@ ____
 ### Social page  
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <div style="display: flex; flex-direction: column; gap: 10px;">
-    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+    <img src="[HomeScreen](uploads/9b4a2924363a37b7269218c46da757ff/HomeScreen)" alt="Goals screen" width="125"/>
   </div>
   <p>
     Friends can be added using the add friend icon in the top right. From this screen, friend activity such as reactions to articles is displayed so the user can keep up with their friends.
@@ -79,7 +79,7 @@ Allows the user to sort articles displayed on the home screen by category, count
 ### Home Screen
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <div style="display: flex; flex-direction: column; gap: 10px;">
-    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+    <img src="[HomeScreen](uploads/c92887943c72979c7c67dd83031c69c7/HomeScreen)" alt="Goals screen" width="125"/>
   </div>
   <p>
 The home screen is the first screen the user sees after logging in and holds news articles for users to select and view. Articles are previewed with their title, a thumbnail, and a political bias flag in the top right, while giving the user the option to go directly to the article URL or going to the Condensed Article page. A search bar and filter menu is also featured on this screen which can be used to customize the displayed articles to the user’s preference.
