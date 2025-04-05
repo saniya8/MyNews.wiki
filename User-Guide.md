@@ -18,7 +18,7 @@ ____
 
 ## Social page  
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="100"/>
   <p>
     Friends can be added using the add friend icon in the top right. From this screen, friend activity such as reactions to articles is displayed so the user can keep up with their friends.
   </p>
@@ -28,7 +28,7 @@ ____
 
 ## Goals
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="100"/>
   <p>
     The goals screen features a prominent streak banner that keeps track of consecutive days the user has logged on to the app, encouraging frequent use and return to the app. The user also has missions which have a variety of goals and progress bars to display progress.
   </p>
