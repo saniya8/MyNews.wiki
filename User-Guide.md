@@ -3,7 +3,11 @@
 This app supports Android 8.0 and newer. The app was tested on MacOS, using a Pixel 5 emulator on Android 15.
 
 ### Features
+
+![testimagenews](uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png)
 - **Social Page**: Friends can be added using the add friend icon in the top right. From this screen, friend activity such as reactions to articles is displayed so the user can keep up with their friends. 
+
+![testimagenews](uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png)
 - **Goals**: The goals screen features a prominent streak banner that keeps track of consecutive days the user has logged on to the app, encouraging frequent use and return to the app. The user also has missions which have a variety of goals and progress bars to display progress.
 - **Reactions**: By long pressing on an article while the user is on the home screen, a pop up is displayed with multiple reactions. When a user reacts to an article, that relationship is saved and shared with the user’s friends on the friend activity screen.
 - **Saving Articles**: An article can be saved by swiping right on an article on the home screen. Saved articles are found on the saved article screen, where they can be deleted if the user no longer wants them stored.
