@@ -18,7 +18,9 @@ ____
 
 ### Social page  
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
     Friends can be added using the add friend icon in the top right. From this screen, friend activity such as reactions to articles is displayed so the user can keep up with their friends.
   </p>
@@ -28,7 +30,9 @@ ____
 
 ### Goals
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
     The goals screen features a prominent streak banner that keeps track of consecutive days the user has logged on to the app, encouraging frequent use and return to the app. The user also has missions which have a variety of goals and progress bars to display progress.
   </p>
@@ -38,7 +42,9 @@ ____
 
 ### Reactions
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
     By long pressing on an article while the user is on the home screen, a pop up is displayed with multiple reactions. When a user reacts to an article, that relationship is saved and shared with the user’s friends on the friend activity screen.
   </p>
@@ -48,7 +54,9 @@ ____
 
 ### Saving Articles
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
 An article can be saved by swiping right on an article on the home screen. Saved articles are found on the saved article screen, where they can be deleted if the user no longer wants them stored.
   </p>
@@ -58,7 +66,9 @@ An article can be saved by swiping right on an article on the home screen. Saved
 
 ### Filter Menu
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
 Allows the user to sort articles displayed on the home screen by category, country, and/or date range. 
   </p>
@@ -68,7 +78,9 @@ Allows the user to sort articles displayed on the home screen by category, count
 
 ### Home Screen
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
 The home screen is the first screen the user sees after logging in and holds news articles for users to select and view. Articles are previewed with their title, a thumbnail, and a political bias flag in the top right, while giving the user the option to go directly to the article URL or going to the Condensed Article page. A search bar and filter menu is also featured on this screen which can be used to customize the displayed articles to the user’s preference.
   </p>
