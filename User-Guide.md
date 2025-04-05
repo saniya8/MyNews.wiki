@@ -78,7 +78,9 @@ The home screen is the first screen the user sees after logging in and holds new
 
 ### Condensed News Article
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
 This feature allows users to access a simple page with a condensed text summary of an article. The text is extracted from the URL and summarized using AI. Users can customize the length of the summary in the settings screen.
   </p>
