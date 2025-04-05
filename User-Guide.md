@@ -16,7 +16,7 @@ This app supports Android 8.0 and newer. The app was tested on MacOS, using a Pi
 ____
 
 
-# Social page  
+### Social page  
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
@@ -26,7 +26,7 @@ ____
 
 ---
 
-# Goals
+### Goals
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
@@ -36,9 +36,9 @@ ____
 
 ---
 
-## Reactions
+### Reactions
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
     By long pressing on an article while the user is on the home screen, a pop up is displayed with multiple reactions. When a user reacts to an article, that relationship is saved and shared with the user’s friends on the friend activity screen.
   </p>
@@ -46,9 +46,9 @@ ____
 
 ---
 
-## Saving Articles
+### Saving Articles
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
 An article can be saved by swiping right on an article on the home screen. Saved articles are found on the saved article screen, where they can be deleted if the user no longer wants them stored.
   </p>
@@ -56,9 +56,9 @@ An article can be saved by swiping right on an article on the home screen. Saved
 
 ---
 
-## Filter Menu
+### Filter Menu
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
 Allows the user to sort articles displayed on the home screen by category, country, and/or date range. 
   </p>
@@ -66,9 +66,9 @@ Allows the user to sort articles displayed on the home screen by category, count
 
 ---
 
-## Home Screen
+### Home Screen
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
 The home screen is the first screen the user sees after logging in and holds news articles for users to select and view. Articles are previewed with their title, a thumbnail, and a political bias flag in the top right, while giving the user the option to go directly to the article URL or going to the Condensed Article page. A search bar and filter menu is also featured on this screen which can be used to customize the displayed articles to the user’s preference.
   </p>
@@ -76,9 +76,9 @@ The home screen is the first screen the user sees after logging in and holds new
 
 ---
 
-## Condensed News Article
+### Condensed News Article
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
 This feature allows users to access a simple page with a condensed text summary of an article. The text is extracted from the URL and summarized using AI. Users can customize the length of the summary in the settings screen.
   </p>
@@ -86,9 +86,9 @@ This feature allows users to access a simple page with a condensed text summary 
 
 ---
 
-## Settings
+### Settings
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
   <p>
 This screen displays some basic user information such as username and email and lets the user log out or delete their account. This is also where the condensed article word count can be customized.
   </p>
