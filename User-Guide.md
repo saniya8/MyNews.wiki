@@ -32,41 +32,30 @@ The goals screen features a prominent streak banner that keeps track of consecut
 ____
 
 
-## 🥅 Goals  
+## Social page  
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
   <p>
-    The Goals screen features a prominent <strong>streak banner</strong> that tracks consecutive login days, encouraging frequent use.  
-    Users also have <strong>missions</strong> with progress bars to show completion.
+    Friends can be added using the add friend icon in the top right. From this screen, friend activity such as reactions to articles is displayed so the user can keep up with their friends.
   </p>
 </div>
 
 ---
 
-## 🎭 Reactions  
+## Goals
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Reactions screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
   <p>
-    Long-press an article on the home screen to bring up multiple <strong>reactions</strong>.  
-    When a user reacts, it’s saved and shown to friends on the <strong>Friend Activity</strong> screen.
+    The goals screen features a prominent streak banner that keeps track of consecutive days the user has logged on to the app, encouraging frequent use and return to the app. The user also has missions which have a variety of goals and progress bars to display progress.
   </p>
 </div>
 
 ---
 
-## 💾 Saving Articles  
+## Reactions
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Saved Articles screen" width="150"/>
+  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="150"/>
   <p>
-    Swipe <strong>right</strong> on an article to save it.  
-    Saved articles appear in a dedicated screen and can be removed anytime.
+    By long pressing on an article while the user is on the home screen, a pop up is displayed with multiple reactions. When a user reacts to an article, that relationship is saved and shared with the user’s friends on the friend activity screen.
   </p>
 </div>
-
----
-
-## 🧮 Filter Menu  
-<div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="images/filter-menu.png" alt="Filter Menu" width="150"/>
-  <p>
-    Sort news by <strong>category</strong>, <strong>country</strong>, or <strong>date range</strong> using the filter menu
