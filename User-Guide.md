@@ -88,7 +88,10 @@ This feature allows users to access a simple page with a condensed text summary 
 
 ### Settings
 <div style="display: flex; align-items: flex-start; gap: 20px;">
-  <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  <div style="display: flex; flex-direction: column; gap: 10px;">
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+    <img src="uploads/e3dd6fd056333f94f909c9ea120fd07d/testimagenews.png" alt="Goals screen" width="125"/>
+  </div>
   <p>
 This screen displays some basic user information such as username and email and lets the user log out or delete their account. This is also where the condensed article word count can be customized.
   </p>
