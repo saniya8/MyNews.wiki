@@ -2,7 +2,9 @@ Release date: 07-March-2025
 
 Version: 1.2.0
 
-We’ve rolled out some handy updates to streamline your experience and spruce up how you interact with news. Here's what's fresh in this release:
+We’ve rolled out some handy updates to streamline your experience and improve how you interact with news. 
+
+What's new in this release:
 
 - **No More Username Twins**: Registration now ensures every username stands alone—no duplicates allowed.
 - **NewsAPI Boost**: The home page taps into NewsAPI to bring you a steady flow of articles from across the web.
