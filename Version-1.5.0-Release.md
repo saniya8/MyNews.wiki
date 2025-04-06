@@ -2,7 +2,7 @@ Release date: 04-April-2025
 
 Version: 1.5.0
 
-Our final release! Reorganization
+Our final release! No feature changes, just cleaning up some code and reorganizing files.
 
 What's new:
 * **Code Reorganization**
