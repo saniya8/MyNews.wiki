@@ -2,13 +2,14 @@
 title: Version 1.1.0 Release
 ---
 
+
 Release date: 14-February-2025
 
 Version: 1.1.0
 
 Welcome to our very first release! We’re kicking things off with the essentials to get you started.
 
-What's new inside this milestone drop:
+What's new inside our first milestone drop:
 
 - **Solid Account Authentication**: We’ve hooked up Firebase to securely store your account details, laying the foundation for smooth profile authentication.
 - **Login Screen Debut**: A clean, user-friendly login and registration page is now live—your gateway to getting started.
