@@ -52,5 +52,18 @@ Our users are people who want to be more informed about the world, but do not ha
 
 By tackling our identified underlying problem, we hope to provide an application that solves the pain points above by simplifying and aggregating news sources for our target users.
 
+# Revisions
 
+**Overall**
+- Nearly no deviations made from original project proposal
+
+**Delivered On**
+
+- Retrieve news from a variety of reliable news sources per the news API that was chosen
+- Provide users news from multiple news sources with the ability to filter news (category, country, date range, and search query)
+- Help users to digest information quicker by using AI to develop the summary of the article
+
+**Deviations**
+
+- MyNews does not provide filtering on article length 
 
