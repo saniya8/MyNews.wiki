@@ -260,4 +260,3 @@ Actions:
 - Jason to add the User Guide to the Wiki
 - Oliver to add the Design Diagrams to the Wiki
 - Michael to create release notes and update README.md
-- 
