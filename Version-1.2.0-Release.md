@@ -22,4 +22,4 @@ Issues
 - [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
 
 Installer
-- [MyNews-Demo2.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-demo2.apk?ref_type=heads)
+- [MyNews-Demo2.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-Version-1-0-2.apk?ref_type=heads)
