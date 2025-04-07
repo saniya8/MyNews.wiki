@@ -36,7 +36,7 @@ Allows the user to sort articles displayed on the home screen by category or cou
 <img src="uploads/2495f48a46c51b0189823d135078c332/SavedArticles" alt="Saved Articles" width="125"/>
   </div>
   <p>
-An article can be saved by swiping right to left on an article on the home screen. Saved articles are found on the saved article screen. Here, they can be deleted by swiping left to right if the user no longer wants them stored. Saved articles are stored in the order that they were added.
+An article can be saved by swiping right to left on an article on the home screen. Saved articles are found on the saved article screen, navigated to by clicking the bookmark icon in the top right of the home screen. Here, they can be deleted by swiping left to right if the user no longer wants them stored. Saved articles are stored in the order that they were added.
   </p>
 </div>
 
