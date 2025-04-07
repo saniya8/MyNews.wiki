@@ -73,7 +73,7 @@ This feature allows users to access a simple page with a condensed text summary 
 <img src="uploads/b040fb127d11b3877d9a452c4151a2aa/Friends" alt="Friends" width="125"/>
   </div>
   <p>
-    Friends can be added/deleted using the add friend icon in the top right. There, the user can search for other usernames in the search bar, and click on the add icon to add them. From this screen, friend activity, such as reactions to articles is displayed so the user can keep up with their friends.
+    Friends can be added/deleted using the add friend icon in the top right. There, the user can search for other usernames in the search bar, and click on the add icon to add them. From this screen, friend activity, such as reactions to articles is displayed so the user can keep up with their friends. Users can click on their friend's reaction to view the article that their friend reacted to. Users can also search by username in the search bar to view specific friends' reactions.
   </p>
 </div>
 
