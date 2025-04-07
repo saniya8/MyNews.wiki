@@ -52,3 +52,20 @@ List of Features
 ![image](uploads/985572d6f43c35488a41bd9c5be1e4ab/image.png){width=608 height=356}
 
 ![image](uploads/3fdacda173d815294c9f4ad97cbe458f/image.png){width=584 height=383}
+
+# Revisions
+
+**Overall**
+- Nearly no deviations made from original design proposal
+
+**Delivered On**
+
+- Aggregating news from multiple news sources, done using the NewsApi
+- Developing a political bias flag tagged onto each article for users to identify the bias associated with the source
+- Developed a social component allowing users to add friends and view their reactions
+- Developed a gamification component by creating a Streaks feature, as well as different missions that the user can work towards.
+
+**Deviations**
+- Did not provide a reliability check/verified article feature. This was due to limitations of information provided by the API. However, the API does provide information from a variety of news sources, many of which are reliable or mainstream
+- Within the social component, did not include commenting on articles. Users can only react to articles, which their friends can see
+- Did not add high personalization in terms of themes/colours on the app. 
