@@ -239,3 +239,25 @@ Actions:
 - Oliver to talk give update on friends feature (mostly UI for this demo)
 - Jason to talk about the condensed article feature
 - Michael to talk about final implementation of the goals page
+
+**Final Submission Meeting (Apr 6, 2025)**
+
+Attendees:
+- Everyone
+
+Agenda:
+- Review all final deliverables
+
+Notes:
+- Each person talk about features that have been implemented/features that will be implemented for next sprint and overall update on their work
+- This is the final demo so ensure all aspects of the feature are shown
+
+Decisions:
+- Everyone in agreement that submission is good
+
+Actions:
+- Saniya to do the release
+- Jason to add the User Guide to the Wiki
+- Oliver to add the Design Diagrams to the Wiki
+- Michael to create release notes and update README.md
+- 
