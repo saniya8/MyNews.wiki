@@ -1,10 +1,11 @@
 ## Installation Requirements
 
-This app supports Android 8.0 and newer. The app was tested on MacOS, using a Pixel 5 emulator on Android 15.
+This app supports Android 8.0 and newer. The app was tested on MacOS, using a Pixel 5 and Pixel 9 Pro emulator on Android 15 (API 35).
+
 
 ## Features
 
-### Social page  
+### Social  
 <div style="display: flex; align-items: flex-start; gap: 20px;">
   <div style="display: flex; flex-direction: column; gap: 10px;">
     <img src="uploads/7bed2465d0e1aed396c505968adcdccc/FriendActivity" alt="Friend Activity screen" width="125"/>
