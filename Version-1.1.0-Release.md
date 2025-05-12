@@ -20,8 +20,5 @@ What's new inside our first milestone drop:
 
 This is just the beginning—our first step into the wild! Take a look around and let us know what you think as we build from here.
 
-Issues
-- [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
-
 Installer
-- [MyNews-Version-1-0-1.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-Version-1-0-1.apk?ref_type=heads)
+- [MyNews-Version-1-0-1.apk](https://github.com/saniya8/MyNews/blob/main/project/releases/MyNews-Version-1-0-1.apk)
