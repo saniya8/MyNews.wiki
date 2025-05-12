@@ -15,8 +15,5 @@ What's New:
 
 Big changes this release from both the front and back end, blending new social features with tech tune-ups. Dive in and let us know how it lands!
 
-Issues
-- [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
-
 Installer
-- [MyNews-Version-1-0-3.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-Version-1-0-3.apk?ref_type=heads)
+- [MyNews-Version-1-0-3.apk](https://github.com/saniya8/MyNews/blob/main/project/releases/MyNews-Version-1-0-3.apk)
