@@ -18,8 +18,5 @@ What's new in this release:
 
 This update keeps things practical with a little extra polish. Give it a spin and let us know how it feels!
 
-Issues
-- [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
-
 Installer
-- [MyNews-Version-1-0-2.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-Version-1-0-2.apk?ref_type=heads)
+- [MyNews-Version-1-0-2.apk](https://github.com/saniya8/MyNews/blob/main/project/releases/MyNews-Version-1-0-2.apk)
