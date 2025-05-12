@@ -21,8 +21,5 @@ What's new:
 
 This release is all about giving you more control and a sturdier app to play with. Jump in and see what clicks!
 
-Issues
-- [Issues List](https://git.uwaterloo.ca/m49ye/team-102-5/-/issues/?sort=created_date&state=all&first_page_size=100)
-
 Installer
-- [MyNews-Version-1-0-4.apk](https://git.uwaterloo.ca/m49ye/team-102-5/-/blob/main/project/releases/MyNews-Version-1-0-4.apk?ref_type=heads)
+- [MyNews-Version-1-0-4.apk](https://github.com/saniya8/MyNews/blob/main/project/releases/MyNews-Version-1-0-4.apk)
